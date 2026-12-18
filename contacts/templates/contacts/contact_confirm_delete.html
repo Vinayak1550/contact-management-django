@@ -1,0 +1,7 @@
+{% extends "contacts/base.html" %}
+{% block content %}
+<h2>Delete {{ object.name }}?</h2>
+<form method="post">{% csrf_token %}
+<button class="btn btn-danger">Yes, delete</button>
+<a class="btn btn-secondary" href="{% url 'contact-list' %}">Cancel</a></form>
+{% endblock %}
